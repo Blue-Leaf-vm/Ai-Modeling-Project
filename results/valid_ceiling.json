@@ -1,0 +1,18 @@
+{
+  "scope": "Valid only, retrospective upper bound, no Test evaluation",
+  "sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+  "k": 10,
+  "threshold": 3890.0,
+  "days": 61,
+  "days_zero": 8,
+  "days_one_to_nine": 13,
+  "days_at_least_ten": 40,
+  "positives_on_days_below_ten": 25,
+  "valid_positives": 3459,
+  "selected": 610,
+  "maximum_hits": 425,
+  "maximum_precision_at_10": 0.6967213114754098,
+  "maximum_recall_at_10": 0.12286788089043076,
+  "human_rank_hits": 425,
+  "human_rank_days_at_maximum": 61
+}

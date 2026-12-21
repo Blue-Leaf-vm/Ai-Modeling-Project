@@ -1,0 +1,31 @@
+{
+  "scope": "post-hoc Valid only; not used to select or re-evaluate Test",
+  "sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+  "scikit_learn": "1.8.0",
+  "rows": [
+    {
+      "threshold": 0.3,
+      "predicted_positive": 3757,
+      "precision": 0.8804897524620708,
+      "recall": 0.9563457646718705,
+      "f1": 0.9168514412416852,
+      "auc": 0.9887549195248193
+    },
+    {
+      "threshold": 0.5,
+      "predicted_positive": 3706,
+      "precision": 0.8893685914732865,
+      "recall": 0.9528765539173172,
+      "f1": 0.9200279134682484,
+      "auc": 0.9887549195248193
+    },
+    {
+      "threshold": 0.7,
+      "predicted_positive": 3638,
+      "precision": 0.8977460142935679,
+      "recall": 0.9442035270309338,
+      "f1": 0.9203888967169226,
+      "auc": 0.9887549195248193
+    }
+  ]
+}

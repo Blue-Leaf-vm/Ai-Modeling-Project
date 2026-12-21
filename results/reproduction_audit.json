@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-21",
+  "scope": "AI-run same-host isolated copy; not peer reproduction; Valid only",
+  "fresh_project_extract": true,
+  "isolated_venv": true,
+  "install_from_registry": "failed: offline cache absent, PyPI request timeout",
+  "fallback": "copied 17 already-installed distributions into isolated venv; imports checked within venv",
+  "dependency_check": "PASS (uv pip check, 17 packages)",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "test_scoring": false,
+  "peer_reproduction": "pending",
+  "raw_sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+  "matches": {
+    "scoreboard.csv": {
+      "byte_identical": true,
+      "expected_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c",
+      "reproduced_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c"
+    },
+    "results/valid_thresholds.json": {
+      "byte_identical": true,
+      "expected_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342",
+      "reproduced_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342"
+    },
+    "results/valid_ceiling.json": {
+      "byte_identical": true,
+      "expected_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f",
+      "reproduced_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f"
+    },
+    "results/valid_followup.json": {
+      "byte_identical": true,
+      "expected_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee",
+      "reproduced_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee"
+    }
+  },
+  "fresh_registry_install": {
+    "date": "2026-12-21",
+    "scope": "AI-run same-host fresh extract and empty venv; no existing installed package reuse; Train/Valid only",
+    "python": "3.12.16",
+    "platform": "Linux",
+    "uv": "0.13.15",
+    "install_command": "uv pip install --no-cache -r requirements-followup.txt",
+    "install_status": "PASS",
+    "packages_before_install": [],
+    "packages_installed": [
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "fonttools==4.69.1",
+      "joblib==1.5.3",
+      "kiwisolver==1.5.1",
+      "matplotlib==3.10.8",
+      "numpy==2.3.5",
+      "packaging==26.4",
+      "pandas==2.2.3",
+      "pillow==13.0.0",
+      "pyparsing==3.3.4",
+      "python-dateutil==4.0.0",
+      "pytz==2026.6",
+      "scikit-learn==1.8.0",
+      "scipy==1.17.0",
+      "threadpoolctl==3.6.0",
+      "tzdata==2026.6"
+    ],
+    "dependency_check": "PASS (17 packages)",
+    "raw_sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+    "matches": {
+      "scoreboard.csv": {
+        "byte_identical": true,
+        "expected_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c",
+        "reproduced_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c"
+      },
+      "results/valid_thresholds.json": {
+        "byte_identical": true,
+        "expected_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342",
+        "reproduced_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342"
+      },
+      "results/valid_ceiling.json": {
+        "byte_identical": true,
+        "expected_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f",
+        "reproduced_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f"
+      },
+      "results/valid_followup.json": {
+        "byte_identical": true,
+        "expected_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee",
+        "reproduced_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee"
+      }
+    },
+    "eda_and_overfit_execution": "PASS; original figures preserved",
+    "render_submission_figures": "PASS; existing Test aggregate visualization only, no Test scoring",
+    "figure_comparison": {
+      "ridership-distribution.png": "different PNG bytes; originals retained",
+      "ridership-overfit.png": "different PNG bytes; originals retained",
+      "ridership-weekday.png": "different PNG bytes; originals retained",
+      "test-confusion-matrix.png": "byte-identical",
+      "valid-scoreboard.png": "byte-identical"
+    },
+    "overfit_results": [
+      {
+        "depth": "2",
+        "train": 0.6758474576271186,
+        "valid": 0.6573770491803279
+      },
+      {
+        "depth": "4",
+        "train": 0.677542372881356,
+        "valid": 0.6360655737704918
+      },
+      {
+        "depth": "8",
+        "train": 0.6915254237288135,
+        "valid": 0.6590163934426229
+      },
+      {
+        "depth": "16",
+        "train": 0.6953389830508474,
+        "valid": 0.6524590163934426
+      },
+      {
+        "depth": "None",
+        "train": 0.6961864406779662,
+        "valid": 0.6590163934426229
+      }
+    ],
+    "test_scoring": false,
+    "peer_reproduction": "pending"
+  },
+  "final_reproduction": {
+    "date": "2026-12-21",
+    "scope": "AI-run fresh project copy and newly installed venv; Train/Valid only",
+    "python": "3.12.16",
+    "install": "PASS (17 packages from PyPI, no cache); uv pip check PASS",
+    "source_sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+    "matches": {
+      "scoreboard.csv": {
+        "byte_identical": true,
+        "expected_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c",
+        "reproduced_sha256": "3501b1ab1598bc5c52a37fda2da83cdfdb685c9b02df01810d78dc98dffb7e1c"
+      },
+      "results/valid_thresholds.json": {
+        "byte_identical": true,
+        "expected_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342",
+        "reproduced_sha256": "73a790dda5515d86f33962b6c4b7bc03e06666e2607bd4fd52acf89c749e8342"
+      },
+      "results/valid_ceiling.json": {
+        "byte_identical": true,
+        "expected_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f",
+        "reproduced_sha256": "f9096d2d4fe822ca63c09cec3d6759724144a00be6b87de8d02f4fe3b457f06f"
+      },
+      "results/valid_followup.json": {
+        "byte_identical": true,
+        "expected_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee",
+        "reproduced_sha256": "b542c8c95a1566ccb2c2aba9be363ee7a2c2bb70b81943fa0184fcb54ebe7dee"
+      }
+    },
+    "preprocessing": "PASS; both CSV files and manifest regenerated twice with exact byte match; rows, labels, dates and hashes checked",
+    "preprocessing_manifest_sha256": "f0c53e5d9b1115d4042f6271cc33b48c1ded5f1e73a89e63778572a2f0094c4f",
+    "figure_generation": "PASS, 6 PNG files generated; original EDA and overfit figures kept, permutation chart regenerated from matching JSON",
+    "figure_comparison": {
+      "ridership-distribution.png": "different PNG bytes; original preserved",
+      "ridership-overfit.png": "different PNG bytes; original preserved",
+      "ridership-weekday.png": "different PNG bytes; original preserved",
+      "test-confusion-matrix.png": "byte-identical",
+      "valid-permutation-importance.png": "byte-identical",
+      "valid-scoreboard.png": "byte-identical"
+    },
+    "test_scoring": false,
+    "peer_reproduction": "pending",
+    "original_test_result_json": "not found in available workspace; no reconstruction or new Test evaluation"
+  }
+}

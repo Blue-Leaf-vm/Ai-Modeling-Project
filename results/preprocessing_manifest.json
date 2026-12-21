@@ -1,0 +1,51 @@
+{
+  "scope": "Train/Valid only; no Test rows exported",
+  "source_sha256": "99591265daf498015499f03913cd3253a57c3ff976ae182f9c4af89fcca4e5ba",
+  "threshold": 3890.0,
+  "columns": [
+    "date",
+    "station",
+    "lag1",
+    "lag7",
+    "mean7",
+    "weekday",
+    "month",
+    "count",
+    "y"
+  ],
+  "features": [
+    "lag1",
+    "lag7",
+    "mean7",
+    "weekday",
+    "month"
+  ],
+  "logistic_features": [
+    "lag1",
+    "lag7",
+    "mean7",
+    "station",
+    "weekday",
+    "month"
+  ],
+  "target_only_columns": [
+    "count",
+    "y"
+  ],
+  "splits": {
+    "train": {
+      "rows": 64428,
+      "positive": 12891,
+      "first_date": "2025-01-08",
+      "last_date": "2025-08-31",
+      "sha256": "816c242073202e409d0b81ff7f68a46f8fbcb244149b95caff310500b5a79707"
+    },
+    "valid": {
+      "rows": 16653,
+      "positive": 3459,
+      "first_date": "2025-09-01",
+      "last_date": "2025-10-31",
+      "sha256": "0f46d6a26ce4d3d93f7eab7471e0da4644256b02edca0e91635315dac68fd80b"
+    }
+  }
+}

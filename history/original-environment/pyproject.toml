@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rail-delay-ml"
+version = "0.1.0"
+description = "Evidence-first rail delay feasibility and ML pipeline"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "httpx>=0.28,<0.29",
+    "python-dotenv>=1.0,<2",
+    "pandas>=2.2,<3",
+    "numpy>=2,<3",
+    "scikit-learn>=1.6,<2",
+    "matplotlib>=3.9,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

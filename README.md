@@ -96,4 +96,3 @@ python code/check_valid_reproduction.py reports/private
 추가 상한 점검은 날짜별 양성 개수를 이용한 사후 분석이다. Test를 다시 열어 점수를 계산하지 않았고 모델을 재선정하지 않았다. Valid의 최대 Precision@10은 425/610으로 확인되었다.
 
 마지막 수정 후 빈 환경에서 신규 설치, 전처리 CSV 2개와 manifest의 반복 생성, 기존 Valid 결과 4개 일치 및 그림 6개 생성까지 다시 확인했다. 전처리 CSV는 별도 제출용으로 제공하며 프로젝트 ZIP에는 생성 코드와 manifest만 포함한다.
-# Ai-Modeling-Project
